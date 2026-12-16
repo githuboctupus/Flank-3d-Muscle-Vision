@@ -968,7 +968,7 @@ function AICommandBar({
             onSubmit()
           }
         }}
-        placeholder='e.g. "hide the forearms and color the quads red"'
+        placeholder='currently not working'
         rows={2}
         style={{ ...styles.input, resize: 'vertical', marginBottom: 8 }}
       />
